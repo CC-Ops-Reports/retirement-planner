@@ -3,8 +3,9 @@
  * build.js — encrypts the plaintext masters into password-locked pages
  * for public hosting.
  *
- *   source.html        -> index.html   (the planner)
- *   binder-source.html -> binder.html  (the Fred & Beth binder)
+ *   source.html          -> index.html     (the planner)
+ *   todo-source.html     -> todo.html      (the to-do & notes page)
+ *   maryland-source.html -> maryland.html  (the Maryland house sell-or-rent worksheet)
  *
  * Usage:
  *   PLANNER_PW='the password' node build.js
@@ -23,8 +24,9 @@ const path = require('path');
 
 const ITER = 310000;                 // PBKDF2 rounds (deliberately slow)
 const PAGES = [
-  { src: 'source.html',      out: 'index.html', title: "Mom and Dad's Retirement Plan" },
-  { src: 'todo-source.html', out: 'todo.html',  title: "To-Do & Notes" },
+  { src: 'source.html',          out: 'index.html',    title: "Mom and Dad's Retirement Plan" },
+  { src: 'todo-source.html',     out: 'todo.html',     title: "To-Do & Notes" },
+  { src: 'maryland-source.html', out: 'maryland.html', title: "Maryland House — Sell or Rent?" },
 ];
 
 const password = process.env.PLANNER_PW;
