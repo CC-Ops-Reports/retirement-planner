@@ -6,6 +6,7 @@
  *   source.html          -> index.html     (the planner)
  *   todo-source.html     -> todo.html      (the to-do & notes page)
  *   maryland-source.html -> maryland.html  (the Maryland house sell-or-rent worksheet)
+ *   tax-source.html      -> tax.html       (the yearly tax estimator)
  *
  * Usage:
  *   PLANNER_PW='the password' node build.js
@@ -27,6 +28,7 @@ const PAGES = [
   { src: 'source.html',          out: 'index.html',    title: "Mom and Dad's Retirement Plan" },
   { src: 'todo-source.html',     out: 'todo.html',     title: "To-Do & Notes" },
   { src: 'maryland-source.html', out: 'maryland.html', title: "Maryland House — Sell or Rent?" },
+  { src: 'tax-source.html',      out: 'tax.html',      title: "Tax Estimator" },
 ];
 
 const password = process.env.PLANNER_PW;
